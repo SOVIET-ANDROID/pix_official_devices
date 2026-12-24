@@ -1,0 +1,2 @@
+- Android 17 QPR2
+- December 2026 security patch
