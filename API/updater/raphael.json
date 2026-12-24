@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1798067528,
+    "datetime": 1798108716,
     "files": [
       {
-        "filename": "PixelOS_raphael-17.2-20261223-2312.zip",
+        "filename": "PixelOS_raphael-17.2-20261224-1038.zip",
         "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "sha256": "64a8a2093879c553e1e7980952b8a73f3aa65a32cf21fefb9e664e7cdbbc9ac9",
-        "size": 2871745339,
-        "url": "https://downloads.sourceforge.net/project/raph-stuff/rom/pixelos/PixelOS_raphael-17.2-20261223-2312.zip",
+        "sha256": "916bf6d96996aba3f5abcf57e43cd98101a5417a262c4af9a24d20bfe3dc8c50",
+        "size": 2874546428,
+        "url": "https://downloads.sourceforge.net/project/raph-stuff/rom/pixelos/PixelOS_raphael-17.2-20261224-1038.zip",
         "ota_property_files": "metadata:69:341,metadata.pb:478:234                 "
       }
     ],
